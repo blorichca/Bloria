@@ -1,14 +1,12 @@
 /*
- * Globals
+ * Globals - Neo-Brutalist Style
  */
 
-
-/* Custom default button */
 .btn-light,
 .btn-light:hover,
 .btn-light:focus {
-  color: #333;
-  text-shadow: none; /* Prevent inheritance from `body` */
+  color: #0A0A0A;
+  text-shadow: none;
 }
 
 
@@ -17,12 +15,13 @@
  */
 
 body {
-  text-shadow: 0 .05rem .1rem rgba(0, 0, 0, .5);
-  box-shadow: inset 0 0 5rem rgba(0, 0, 0, .5);
+  /* Remove dark cover template vignette — Neo-Brutalist uses flat, clean backgrounds */
+  text-shadow: none;
+  box-shadow: none;
 }
 
 .cover-container {
-  max-width: 42em;
+  max-width: 44em;
 }
 
 
@@ -31,13 +30,17 @@ body {
  */
 
 .nav-masthead .nav-link {
-  color: rgba(255, 255, 255, .5);
-  border-bottom: .25rem solid transparent;
+  color: #0A0A0A;
+  border-bottom: 3px solid transparent;
+  text-transform: uppercase;
+  font-family: 'Archivo Black', sans-serif;
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
 }
 
 .nav-masthead .nav-link:hover,
 .nav-masthead .nav-link:focus {
-  border-bottom-color: rgba(255, 255, 255, .25);
+  border-bottom-color: #FF3F00;
 }
 
 .nav-masthead .nav-link + .nav-link {
@@ -45,6 +48,6 @@ body {
 }
 
 .nav-masthead .active {
-  color: #fff;
-  border-bottom-color: #fff;
+  color: #0A0A0A;
+  border-bottom-color: #FF3F00;
 }
